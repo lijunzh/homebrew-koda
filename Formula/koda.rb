@@ -1,24 +1,24 @@
 class Koda < Formula
   desc "High-performance AI coding agent built in Rust"
   homepage "https://github.com/lijunzh/koda"
-  version "0.9.12"
+  version "0.9.13"
   license "MIT"
 
   # Apple Silicon only since 0.7.1: on an Intel Mac, Homebrew says
   # the formula needs ARM64; `cargo install koda-cli --locked` works.
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/lijunzh/koda/releases/download/v0.9.12/koda-aarch64-apple-darwin.tar.gz"
-    sha256 "a018e54a25545eabbf02efb443a107be897f840dc6211aab414e25f0431688e0"
+    url "https://github.com/lijunzh/koda/releases/download/v0.9.13/koda-aarch64-apple-darwin.tar.gz"
+    sha256 "87bdb044061090e9d919fd7656cfd7320370d42e013dcc6c74f11a319c969766"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/lijunzh/koda/releases/download/v0.9.12/koda-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "50500dcb37d4d4729a09d122fcb314fe90b63e61c1f3ab5f953fa685e9345623"
+      url "https://github.com/lijunzh/koda/releases/download/v0.9.13/koda-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6ec02101e589bcde024ec188fcbfa2bd2faf7afac055ad4ea7804426a7cd10e2"
     else
-      url "https://github.com/lijunzh/koda/releases/download/v0.9.12/koda-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f6d9a85e21c0948c1cf1b3d5eac5eec6a496cf9da4786ade77648679ada5fcff"
+      url "https://github.com/lijunzh/koda/releases/download/v0.9.13/koda-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "582d3070c73c589349bb7676d2dfd47d291303f83dd1d63943456a8905932834"
     end
   end
 
